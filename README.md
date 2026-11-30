@@ -1,6 +1,6 @@
-# ECGâ€“PPG Timing Integrity
+# ECGÃ¢â‚¬â€œPPG Timing Integrity
 
-Research on correcting ECGâ€“PPG timing errors while preserving physiological timing changes.
+Research on correcting ECGÃ¢â‚¬â€œPPG timing errors while preserving physiological timing changes.
 
 ## Project details
 
@@ -155,6 +155,12 @@ The command completes even when qualification fails; inspect
 Run `python -m experiments.pulse_landmarks` after the dataset download.
 Exports all beat candidates, rejection reasons, polarity/filter sensitivity and
 review plots. See [methods and limitations](docs/research/assignment-08-landmarks.md).
+
+## Assignment 09: Measured-series timing perturbations
+
+Run `python -m experiments.measured_timing`. This evaluates five methods against
+known errors added to measured landmark series. Clock-reference observations are
+simulated. See [protocol, results and limits](docs/research/assignment-09-measured-timing.md).
 
 ## Working process
 
