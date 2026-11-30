@@ -107,3 +107,37 @@ changes, and commit it with the work it describes.
 - Recorded a backward timestamp discontinuity without modifying source timestamps.
 - Saved the numerical audit, attributed signal figure and source-linked research report.
 - Passed all 43 local tests, including 11 new dataset-audit tests.
+
+## 2026-11-29 — Assignment 08: Extract exploratory pulse landmarks
+
+**Contributor:** Bhargav Gandhi, with Codex-assisted implementation and analysis.
+
+### Work completed
+
+- Implemented derivative and tangent landmarks with per-beat rejection reasons.
+- Audited both signal polarities and three smoothing windows; documented the exploratory polarity choice.
+- Saved 613 candidate rows, sensitivity results, provenance and review figures.
+- Passed 50 local tests, including seven new waveform checks.
+
+## 2026-11-29 — Assignment 09: Inject errors into measured landmark series
+
+**Contributor:** Bhargav Gandhi, with Codex-assisted implementation and analysis.
+
+### Work completed
+
+- Compared five correction methods across 40 conditions and 20 fixed noise seeds.
+- Saved complete trials, paired aggregate metrics, provenance and comparison plots.
+- Documented baseline distortion, sparse-anchor failure and simulated-reference assumptions.
+- Passed 56 local tests, including six new experiment checks.
+
+## 2026-11-29 — Assignment 10: Stress waveform timing and landmark recovery
+
+**Contributor:** Bhargav Gandhi, with Codex-assisted implementation and analysis.
+
+### Work completed
+
+- Implemented waveform time warps, redetection and explicit beat-retention accounting.
+- Evaluated 108 conditions across shifts, drift, smoothing and amplitude noise.
+- Saved aggregate results, plots, provenance and the full pair-table checksum.
+- Added one-command reproduction and numerical reference verification for Assignments 08–10.
+- Passed 62 local tests, including six new waveform perturbation checks.

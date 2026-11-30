@@ -1,0 +1,77 @@
+{
+  "settings": {
+    "smoothing_samples": 21,
+    "polarity": -1,
+    "search_start_ms": 80.0,
+    "search_end_ms": 450.0,
+    "lookback_ms": 120.0,
+    "minimum_amplitude_noise_ratio": 3.0
+  },
+  "baseline_beats": 318,
+  "seeds": [
+    400,
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411,
+    412,
+    413,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419
+  ],
+  "profiles": [
+    "none",
+    "offset",
+    "linear",
+    "oscillating",
+    "step"
+  ],
+  "anchor_spacing_s": [
+    60,
+    180
+  ],
+  "anchor_noise_sd_ms": [
+    0,
+    5
+  ],
+  "fixed_threshold": 2,
+  "method_evaluations": 4000,
+  "conditions": 40,
+  "simulated_anchor_notice": "Clock measurements are synthesized from injected errors plus noise; not present in the real recording.",
+  "target": "Unperturbed measured landmark series, NOT ground-truth physiological PAT.",
+  "selection": "Exploratory same-record polarity choice; only initially accepted beats; no waveform re-detection.",
+  "uncertainty": "Seed SD quantifies simulated anchor noise only; zero-noise repeated seeds are identical, not independent records.",
+  "provenance": {
+    "source": "https://physionet.org/content/pulse-transit-time-ppg/1.1.0/",
+    "source_version": "1.1.0",
+    "input_sha256": {
+      "csv/s1_sit.csv": "25601a60611e01fe138a88829b202c95f047764f5ee232b4d3457df460133391",
+      "s1_sit.hea": "8f4570b9f58c43d9f0bf1dac3eba71d91acd0d85c6bff33067b7db897ae7209f",
+      "SHA256SUMS.txt": "02b3393e8aecc711a6ec56c19c1c3c9bb6ac0048691780f2c815318dd5c3a3de",
+      "LICENSE.txt": "bcdfcd4f31c790e30fb645dc36414907172405897adff329ad379eed85d12017"
+    },
+    "code_sha256": {
+      "experiments/measured_timing.py": "38cb9b11356588fd9c600b9602cfa7c83e10fd3fe5ff273cf40bee0364242f5a",
+      "experiments/pulse_landmarks.py": "637980c999e810ce236711082d3144ef109835d629947e6b86a1ca30e6c8b013",
+      "experiments/dataset_audit.py": "c65b97fac3cf5dd8bcffee56aa360b2945c5bb3d048c7f09ae5c0c7ca338e417",
+      "experiments/paired_timing.py": "36cff6d87b04d14e844b4bad740262786de7fb3586a8b91bb41f2dee65063475",
+      "experiments/selective_correction.py": "7b96d8ff8a60740c3954543ba33a58bd98e30c1ae896ae67d1bba1c38ed7f5f9"
+    },
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "timeline": "sample index / 500 Hz; raw timestamp discontinuity retained, not used",
+    "license": "ODbL 1.0",
+    "license_url": "https://physionet.org/content/pulse-transit-time-ppg/view-license/1.1.0/"
+  }
+}
