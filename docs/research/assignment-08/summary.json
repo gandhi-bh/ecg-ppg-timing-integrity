@@ -1,0 +1,151 @@
+{
+  "primary_settings": {
+    "smoothing_samples": 21,
+    "polarity": -1,
+    "search_start_ms": 80.0,
+    "search_end_ms": 450.0,
+    "lookback_ms": 120.0,
+    "minimum_amplitude_noise_ratio": 3.0
+  },
+  "primary": {
+    "total": 613,
+    "accepted": 318,
+    "retained_fraction": 0.5187601957585645,
+    "reasons": {
+      "low_amplitude_noise_ratio": 294,
+      "accepted": 318,
+      "search_boundary": 1
+    },
+    "median_tangent_delay_ms": 228.61644623348548,
+    "median_slope_delay_ms": 258.0
+  },
+  "sensitivity": [
+    {
+      "smoothing_samples": 11,
+      "polarity": 1,
+      "search_start_ms": 80.0,
+      "search_end_ms": 450.0,
+      "lookback_ms": 120.0,
+      "minimum_amplitude_noise_ratio": 3.0,
+      "total": 613,
+      "accepted": 11,
+      "retained_fraction": 0.01794453507340946,
+      "reasons": {
+        "low_amplitude_noise_ratio": 593,
+        "accepted": 11,
+        "search_boundary": 9
+      },
+      "median_tangent_delay_ms": 132.06451612903038,
+      "median_slope_delay_ms": 154.0
+    },
+    {
+      "smoothing_samples": 11,
+      "polarity": -1,
+      "search_start_ms": 80.0,
+      "search_end_ms": 450.0,
+      "lookback_ms": 120.0,
+      "minimum_amplitude_noise_ratio": 3.0,
+      "total": 613,
+      "accepted": 314,
+      "retained_fraction": 0.5122349102773246,
+      "reasons": {
+        "low_amplitude_noise_ratio": 293,
+        "accepted": 314,
+        "search_boundary": 6
+      },
+      "median_tangent_delay_ms": 238.50922787194577,
+      "median_slope_delay_ms": 262.0
+    },
+    {
+      "smoothing_samples": 21,
+      "polarity": 1,
+      "search_start_ms": 80.0,
+      "search_end_ms": 450.0,
+      "lookback_ms": 120.0,
+      "minimum_amplitude_noise_ratio": 3.0,
+      "total": 613,
+      "accepted": 1,
+      "retained_fraction": 0.0016313213703099511,
+      "reasons": {
+        "low_amplitude_noise_ratio": 598,
+        "search_boundary": 14,
+        "accepted": 1
+      },
+      "median_tangent_delay_ms": 420.61538461537566,
+      "median_slope_delay_ms": 448.0
+    },
+    {
+      "smoothing_samples": 21,
+      "polarity": -1,
+      "search_start_ms": 80.0,
+      "search_end_ms": 450.0,
+      "lookback_ms": 120.0,
+      "minimum_amplitude_noise_ratio": 3.0,
+      "total": 613,
+      "accepted": 318,
+      "retained_fraction": 0.5187601957585645,
+      "reasons": {
+        "low_amplitude_noise_ratio": 294,
+        "accepted": 318,
+        "search_boundary": 1
+      },
+      "median_tangent_delay_ms": 228.61644623348548,
+      "median_slope_delay_ms": 258.0
+    },
+    {
+      "smoothing_samples": 41,
+      "polarity": 1,
+      "search_start_ms": 80.0,
+      "search_end_ms": 450.0,
+      "lookback_ms": 120.0,
+      "minimum_amplitude_noise_ratio": 3.0,
+      "total": 613,
+      "accepted": 0,
+      "retained_fraction": 0.0,
+      "reasons": {
+        "low_amplitude_noise_ratio": 592,
+        "search_boundary": 21
+      },
+      "median_tangent_delay_ms": null,
+      "median_slope_delay_ms": null
+    },
+    {
+      "smoothing_samples": 41,
+      "polarity": -1,
+      "search_start_ms": 80.0,
+      "search_end_ms": 450.0,
+      "lookback_ms": 120.0,
+      "minimum_amplitude_noise_ratio": 3.0,
+      "total": 613,
+      "accepted": 275,
+      "retained_fraction": 0.44861337683523655,
+      "reasons": {
+        "low_amplitude_noise_ratio": 338,
+        "accepted": 275
+      },
+      "median_tangent_delay_ms": 219.90769230772275,
+      "median_slope_delay_ms": 260.0
+    }
+  ],
+  "raw_timestamps_accepted": false,
+  "interpretation": "Accepted is a heuristic flag, not verified pulse correspondence or physiological ground truth.",
+  "provenance": {
+    "source": "https://physionet.org/content/pulse-transit-time-ppg/1.1.0/",
+    "source_version": "1.1.0",
+    "input_sha256": {
+      "csv/s1_sit.csv": "25601a60611e01fe138a88829b202c95f047764f5ee232b4d3457df460133391",
+      "s1_sit.hea": "8f4570b9f58c43d9f0bf1dac3eba71d91acd0d85c6bff33067b7db897ae7209f",
+      "SHA256SUMS.txt": "02b3393e8aecc711a6ec56c19c1c3c9bb6ac0048691780f2c815318dd5c3a3de",
+      "LICENSE.txt": "bcdfcd4f31c790e30fb645dc36414907172405897adff329ad379eed85d12017"
+    },
+    "code_sha256": {
+      "experiments/pulse_landmarks.py": "637980c999e810ce236711082d3144ef109835d629947e6b86a1ca30e6c8b013",
+      "experiments/dataset_audit.py": "c65b97fac3cf5dd8bcffee56aa360b2945c5bb3d048c7f09ae5c0c7ca338e417"
+    },
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "timeline": "sample index / 500 Hz; raw timestamp discontinuity retained, not used",
+    "license": "ODbL 1.0",
+    "license_url": "https://physionet.org/content/pulse-transit-time-ppg/view-license/1.1.0/"
+  }
+}

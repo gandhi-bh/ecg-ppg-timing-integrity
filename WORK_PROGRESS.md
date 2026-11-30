@@ -107,3 +107,14 @@ changes, and commit it with the work it describes.
 - Recorded a backward timestamp discontinuity without modifying source timestamps.
 - Saved the numerical audit, attributed signal figure and source-linked research report.
 - Passed all 43 local tests, including 11 new dataset-audit tests.
+
+## 2026-11-29 — Assignment 08: Extract exploratory pulse landmarks
+
+**Contributor:** Bhargav Gandhi, with Codex-assisted implementation and analysis.
+
+### Work completed
+
+- Implemented derivative and tangent landmarks with per-beat rejection reasons.
+- Audited both signal polarities and three smoothing windows; documented the exploratory polarity choice.
+- Saved 613 candidate rows, sensitivity results, provenance and review figures.
+- Passed 50 local tests, including seven new waveform checks.

@@ -1,6 +1,6 @@
-# ECG–PPG Timing Integrity
+# ECGâ€“PPG Timing Integrity
 
-Research on correcting ECG–PPG timing errors while preserving physiological timing changes.
+Research on correcting ECGâ€“PPG timing errors while preserving physiological timing changes.
 
 ## Project details
 
@@ -149,6 +149,12 @@ raw-timestamp qualification. This is dataset preparation, not real-data validati
 of our correction method. See the [audit and next experiment](docs/research/assignment-07-dataset-audit.md).
 The command completes even when qualification fails; inspect
 `raw_timestamp_timeline_accepted` in `audit.json`.
+
+## Assignment 08: Exploratory PPG landmarks
+
+Run `python -m experiments.pulse_landmarks` after the dataset download.
+Exports all beat candidates, rejection reasons, polarity/filter sensitivity and
+review plots. See [methods and limitations](docs/research/assignment-08-landmarks.md).
 
 ## Working process
 
