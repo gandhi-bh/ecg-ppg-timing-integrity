@@ -141,3 +141,13 @@ changes, and commit it with the work it describes.
 - Saved aggregate results, plots, provenance and the full pair-table checksum.
 - Added one-command reproduction and numerical reference verification for Assignments 08–10.
 - Passed 62 local tests, including six new waveform perturbation checks.
+
+## 2026-11-29 — Fix README encoding and project status
+
+**Contributor:** Bhargav Gandhi, with Codex assistance for documentation.
+
+### Work completed
+
+- Replaced corrupted ECG-PPG text in the title and opening description.
+- Updated project status, data usage and repository contents through Assignment 10.
+- Saved the README explicitly as UTF-8 and checked local documentation links.
