@@ -1,6 +1,6 @@
-# ECGÃ¢â‚¬â€œPPG Timing Integrity
+# ECGÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“PPG Timing Integrity
 
-Research on correcting ECGÃ¢â‚¬â€œPPG timing errors while preserving physiological timing changes.
+Research on correcting ECGÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“PPG timing errors while preserving physiological timing changes.
 
 ## Project details
 
@@ -161,6 +161,23 @@ review plots. See [methods and limitations](docs/research/assignment-08-landmark
 Run `python -m experiments.measured_timing`. This evaluates five methods against
 known errors added to measured landmark series. Clock-reference observations are
 simulated. See [protocol, results and limits](docs/research/assignment-09-measured-timing.md).
+
+## Assignment 10: Waveform perturbations and reproduction
+
+Run `python -m experiments.waveform_stress` to shift and redetect PPG landmarks.
+Errors are reported together with beat retention. See the
+[waveform experiment](docs/research/assignment-10-waveform-stress.md).
+
+Rebuild all three recording milestones and verify numerical reference artifacts:
+
+```bash
+python -m experiments.reproduce_recording --verify-reference
+```
+
+This requires the checksum-verified public recording downloaded in Assignment 07.
+The full beat-pair table stays under ignored `results/`; its hash and aggregate
+results are versioned. These are exploratory single-record experiments, not
+clinical validation or recovery of unknown real clock errors.
 
 ## Working process
 

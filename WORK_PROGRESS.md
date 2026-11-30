@@ -129,3 +129,15 @@ changes, and commit it with the work it describes.
 - Saved complete trials, paired aggregate metrics, provenance and comparison plots.
 - Documented baseline distortion, sparse-anchor failure and simulated-reference assumptions.
 - Passed 56 local tests, including six new experiment checks.
+
+## 2026-11-29 — Assignment 10: Stress waveform timing and landmark recovery
+
+**Contributor:** Bhargav Gandhi, with Codex-assisted implementation and analysis.
+
+### Work completed
+
+- Implemented waveform time warps, redetection and explicit beat-retention accounting.
+- Evaluated 108 conditions across shifts, drift, smoothing and amplitude noise.
+- Saved aggregate results, plots, provenance and the full pair-table checksum.
+- Added one-command reproduction and numerical reference verification for Assignments 08–10.
+- Passed 62 local tests, including six new waveform perturbation checks.
