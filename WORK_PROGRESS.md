@@ -162,3 +162,15 @@ changes, and commit it with the work it describes.
 - Compared 42 conditions on a fixed 74-beat cohort and retained all exclusion counts.
 - Added analytic interpolation controls and saved metrics, cohort IDs, provenance and a figure.
 - Passed 68 local tests, including six new checks.
+
+## 2026-12-03 - Assignment 12: Transfer frozen settings to another record
+
+**Contributor:** Bhargav Gandhi, with Codex-assisted implementation and analysis.
+
+### Work completed
+
+- Downloaded and checksum-verified the preselected s2_sit recording and audited its timestamps.
+- Applied frozen detector and interpolation settings across 42 conditions without retuning.
+- Saved baseline candidates, an audit, the 989-beat comparison cohort, metrics and review figures.
+- Reproduced both new assignments' numerical outputs exactly on a second run.
+- Passed 73 local tests, including five new protocol/provenance checks.
