@@ -1,0 +1,42 @@
+{
+  "record": "s2_sit",
+  "sample_count": 246206,
+  "header_channels": 18,
+  "csv_columns": [
+    "time",
+    "ecg",
+    "peaks",
+    "pleth_1",
+    "pleth_2",
+    "pleth_3",
+    "pleth_4",
+    "pleth_5",
+    "pleth_6",
+    "lc_1",
+    "lc_2",
+    "temp_1",
+    "temp_2",
+    "temp_3",
+    "a_x",
+    "a_y",
+    "a_z",
+    "g_x",
+    "g_y",
+    "g_z"
+  ],
+  "nominal_frequency_hz": 500.0,
+  "nominal_last_sample_s": 492.41,
+  "raw_timestamp_last_minus_first_s": 492.410003,
+  "timestamp_step_counts_us": {
+    "2000": 246202,
+    "2001": 3
+  },
+  "timestamp_anomalies": [],
+  "raw_timestamps_strictly_increasing": true,
+  "annotated_peak_count": 991,
+  "all_numeric_columns_finite": true,
+  "raw_timestamp_timeline_accepted": true,
+  "nominal_timeline_assumption": "sample index / header frequency; does not prove no dropped samples or clock drift",
+  "selected_ppg": "pleth_3",
+  "signal_units": "native CSV values; no calibration applied"
+}

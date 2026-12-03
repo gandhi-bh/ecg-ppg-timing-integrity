@@ -87,7 +87,7 @@ def audit(csv_path, header_path):
     if n != expected_rows or n < 2:
         raise ValueError(f"Header/CSV sample count mismatch or insufficient rows: {expected_rows}, {n}")
     summary = {
-        "record": "s1_sit", "sample_count": n, "header_channels": int(fields[1]),
+        "record": fields[0], "sample_count": n, "header_channels": int(fields[1]),
         "csv_columns": columns, "nominal_frequency_hz": frequency,
         "nominal_last_sample_s": (n - 1) / frequency,
         "raw_timestamp_last_minus_first_s": elapsed[-1],

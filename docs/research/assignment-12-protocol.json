@@ -1,0 +1,36 @@
+{
+  "selected_record": "s2_sit",
+  "selection": "Next subject, same sitting activity; selected before waveform inspection.",
+  "date": "2026-12-03",
+  "settings": {
+    "smoothing_samples": 21,
+    "polarity": -1,
+    "search_start_ms": 80.0,
+    "search_end_ms": 450.0,
+    "lookback_ms": 120.0,
+    "minimum_amplitude_noise_ratio": 3.0
+  },
+  "windows": [
+    11,
+    21,
+    41
+  ],
+  "shifts_ms": [
+    -1.0,
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    20.0
+  ],
+  "interpolators": [
+    "linear",
+    "cubic"
+  ],
+  "code_sha256_utf8_lf": {
+    "experiments/interpolation_cohort.py": "8d29ae3cf5569cc3c5723aa191c96ef947453d475e28b6b8714d859717cdeaef",
+    "experiments/pulse_landmarks.py": "75992d00e9d9333a1c941b1d96dbfd091faa60a788e360d06da7e6a62eab98fc"
+  },
+  "interpretation": "Prospective transfer check to one previously uninspected record; no tuning, no clinical ground truth, not independent external validation."
+}

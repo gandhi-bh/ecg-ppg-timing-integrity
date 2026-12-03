@@ -1,0 +1,10 @@
+{
+  "total": 991,
+  "accepted": 991,
+  "retained_fraction": 1.0,
+  "reasons": {
+    "accepted": 991
+  },
+  "median_tangent_delay_ms": 205.84905660379445,
+  "median_slope_delay_ms": 238.0
+}
