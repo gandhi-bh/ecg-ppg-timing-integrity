@@ -151,3 +151,14 @@ changes, and commit it with the work it describes.
 - Replaced corrupted ECG-PPG text in the title and opening description.
 - Updated project status, data usage and repository contents through Assignment 10.
 - Saved the README explicitly as UTF-8 and checked local documentation links.
+
+## 2026-12-03 - Assignment 11: Compare interpolation on identical beats
+
+**Contributor:** Bhargav Gandhi, with Codex-assisted implementation and analysis.
+
+### Work completed
+
+- Specified the interpolation grid and next-record selection before execution.
+- Compared 42 conditions on a fixed 74-beat cohort and retained all exclusion counts.
+- Added analytic interpolation controls and saved metrics, cohort IDs, provenance and a figure.
+- Passed 68 local tests, including six new checks.

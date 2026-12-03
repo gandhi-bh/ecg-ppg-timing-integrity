@@ -6,7 +6,7 @@ Research on correcting ECG-PPG timing errors while preserving physiological timi
 
 - **Research vertical:** Sensing & Perception
 - **Contributor:** Bhargav Gandhi
-- **Status:** Assignments 01-10 completed: synthetic timing experiments, a public-recording audit, exploratory pulse landmarks, and controlled timing-error studies. Clinical accuracy and recovery of unknown real clock errors have not been established.
+- **Status:** Assignments 01-11 completed: synthetic timing experiments, a public-recording audit, exploratory pulse landmarks, and controlled timing-error studies. Clinical accuracy and recovery of unknown real clock errors have not been established.
 
 ## The idea in simple language
 
@@ -181,6 +181,13 @@ This requires the checksum-verified public recording downloaded in Assignment 07
 The full beat-pair table stays under ignored `results/`; its hash and aggregate
 results are versioned. These are exploratory single-record experiments, not
 clinical validation or recovery of unknown real clock errors.
+
+## Assignment 11: Fixed-cohort interpolation comparison
+
+Run `python -m experiments.interpolation_cohort`. Linear and cubic interpolation
+are compared on the same beat IDs across shifts and smoothing windows.
+See the [protocol and results](docs/research/assignment-11-fixed-cohort.md), including
+how much data the fixed-cohort requirement excludes.
 
 ## Working process
 
