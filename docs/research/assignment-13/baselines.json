@@ -1,0 +1,158 @@
+[
+  {
+    "record": "s1_sit",
+    "quality_ratio": 1.5,
+    "total": 613,
+    "accepted": 533,
+    "retained_fraction": 0.8694942903752039,
+    "reasons": {
+      "low_amplitude_noise_ratio": 79,
+      "accepted": 533,
+      "search_boundary": 1
+    },
+    "median_tangent_delay_ms": 225.75,
+    "median_slope_delay_ms": 250.0
+  },
+  {
+    "record": "s1_sit",
+    "quality_ratio": 3.0,
+    "total": 613,
+    "accepted": 318,
+    "retained_fraction": 0.5187601957585645,
+    "reasons": {
+      "low_amplitude_noise_ratio": 294,
+      "accepted": 318,
+      "search_boundary": 1
+    },
+    "median_tangent_delay_ms": 228.61644623348548,
+    "median_slope_delay_ms": 258.0
+  },
+  {
+    "record": "s1_sit",
+    "quality_ratio": 6.0,
+    "total": 613,
+    "accepted": 27,
+    "retained_fraction": 0.04404567699836868,
+    "reasons": {
+      "low_amplitude_noise_ratio": 585,
+      "search_boundary": 1,
+      "accepted": 27
+    },
+    "median_tangent_delay_ms": 229.67164179103565,
+    "median_slope_delay_ms": 268.0
+  },
+  {
+    "record": "s2_sit",
+    "quality_ratio": 1.5,
+    "total": 991,
+    "accepted": 991,
+    "retained_fraction": 1.0,
+    "reasons": {
+      "accepted": 991
+    },
+    "median_tangent_delay_ms": 205.84905660379445,
+    "median_slope_delay_ms": 238.0
+  },
+  {
+    "record": "s2_sit",
+    "quality_ratio": 3.0,
+    "total": 991,
+    "accepted": 991,
+    "retained_fraction": 1.0,
+    "reasons": {
+      "accepted": 991
+    },
+    "median_tangent_delay_ms": 205.84905660379445,
+    "median_slope_delay_ms": 238.0
+  },
+  {
+    "record": "s2_sit",
+    "quality_ratio": 6.0,
+    "total": 991,
+    "accepted": 991,
+    "retained_fraction": 1.0,
+    "reasons": {
+      "accepted": 991
+    },
+    "median_tangent_delay_ms": 205.84905660379445,
+    "median_slope_delay_ms": 238.0
+  },
+  {
+    "record": "s3_sit",
+    "quality_ratio": 1.5,
+    "total": 603,
+    "accepted": 602,
+    "retained_fraction": 0.9983416252072969,
+    "reasons": {
+      "accepted": 602,
+      "record_boundary": 1
+    },
+    "median_tangent_delay_ms": 250.77680565897026,
+    "median_slope_delay_ms": 286.0
+  },
+  {
+    "record": "s3_sit",
+    "quality_ratio": 3.0,
+    "total": 603,
+    "accepted": 602,
+    "retained_fraction": 0.9983416252072969,
+    "reasons": {
+      "accepted": 602,
+      "record_boundary": 1
+    },
+    "median_tangent_delay_ms": 250.77680565897026,
+    "median_slope_delay_ms": 286.0
+  },
+  {
+    "record": "s3_sit",
+    "quality_ratio": 6.0,
+    "total": 603,
+    "accepted": 602,
+    "retained_fraction": 0.9983416252072969,
+    "reasons": {
+      "accepted": 602,
+      "record_boundary": 1
+    },
+    "median_tangent_delay_ms": 250.77680565897026,
+    "median_slope_delay_ms": 286.0
+  },
+  {
+    "record": "s1_walk",
+    "quality_ratio": 1.5,
+    "total": 767,
+    "accepted": 766,
+    "retained_fraction": 0.9986962190352021,
+    "reasons": {
+      "accepted": 766,
+      "record_boundary": 1
+    },
+    "median_tangent_delay_ms": 199.28769141530938,
+    "median_slope_delay_ms": 230.0
+  },
+  {
+    "record": "s1_walk",
+    "quality_ratio": 3.0,
+    "total": 767,
+    "accepted": 766,
+    "retained_fraction": 0.9986962190352021,
+    "reasons": {
+      "accepted": 766,
+      "record_boundary": 1
+    },
+    "median_tangent_delay_ms": 199.28769141530938,
+    "median_slope_delay_ms": 230.0
+  },
+  {
+    "record": "s1_walk",
+    "quality_ratio": 6.0,
+    "total": 767,
+    "accepted": 766,
+    "retained_fraction": 0.9986962190352021,
+    "reasons": {
+      "accepted": 766,
+      "record_boundary": 1
+    },
+    "median_tangent_delay_ms": 199.28769141530938,
+    "median_slope_delay_ms": 230.0
+  }
+]

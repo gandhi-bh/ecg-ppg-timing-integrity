@@ -1,0 +1,52 @@
+{
+  "status": "pending independent human review",
+  "cases": 22,
+  "strata": {
+    "s1_sit": {
+      "accepted": {
+        "available": 318,
+        "selected": 4
+      },
+      "rejected": {
+        "available": 295,
+        "selected": 4
+      }
+    },
+    "s2_sit": {
+      "accepted": {
+        "available": 991,
+        "selected": 4
+      },
+      "rejected": {
+        "available": 0,
+        "selected": 0
+      }
+    },
+    "s3_sit": {
+      "accepted": {
+        "available": 602,
+        "selected": 4
+      },
+      "rejected": {
+        "available": 1,
+        "selected": 1
+      }
+    },
+    "s1_walk": {
+      "accepted": {
+        "available": 766,
+        "selected": 4
+      },
+      "rejected": {
+        "available": 1,
+        "selected": 1
+      }
+    }
+  },
+  "seed": 20261207,
+  "packet_sha256": "8630141efc3a3fec281cf2cf78d67ae10cc7c62601012969d6f839596fcc0357",
+  "key_sha256": "565622783e7dbd05ba052d1be0f3b0610fdf224578edcab9742c394ec4d4d91e",
+  "protocol_sha256": "d6672f72b2b6bfe8e6db5c12870dfdedfd1682099c6cb56dbb11e79795e8f149",
+  "generator_sha256": "cff2519d6cbe4d16249bd00143956e53d4b036aa35fdfa5645b3950b6daf85fa",
+  "completed_human_reviews": 0
+}

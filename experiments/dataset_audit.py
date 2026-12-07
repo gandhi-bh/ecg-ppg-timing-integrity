@@ -58,7 +58,11 @@ def audit(csv_path, header_path):
         if not {"time", "ecg", "pleth_3", "peaks"}.issubset(reader.fieldnames or []):
             raise ValueError("Required columns missing")
         columns = reader.fieldnames
+        if len(columns) != len(set(columns)) or any(not name or not name.strip() for name in columns):
+            raise ValueError("Duplicate or empty CSV column name")
         for index, row in enumerate(reader):
+            if None in row or any(value is None for value in row.values()):
+                raise ValueError(f"CSV row width mismatch at row {index}")
             try:
                 now = datetime.fromisoformat(row["time"])
                 values = {key: float(row[key]) for key in columns if key != "time"}
