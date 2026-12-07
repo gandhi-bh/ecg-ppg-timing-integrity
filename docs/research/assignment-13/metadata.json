@@ -1,0 +1,76 @@
+{
+  "protocol": {
+    "date": "2026-12-07",
+    "records": [
+      "s1_sit",
+      "s2_sit",
+      "s3_sit",
+      "s1_walk"
+    ],
+    "selection": "s1_sit and s2_sit already explored; s3_sit and s1_walk preselected before waveform inspection. Same-subject activity is not an independent subject.",
+    "settings": {
+      "smoothing_samples": 21,
+      "polarity": -1,
+      "search_start_ms": 80.0,
+      "search_end_ms": 450.0,
+      "lookback_ms": 120.0
+    },
+    "quality_ratios": [
+      1.5,
+      3.0,
+      6.0
+    ],
+    "shifts_ms": [
+      -20.0,
+      0.0,
+      1.0,
+      2.0,
+      20.0
+    ],
+    "interpolators": [
+      "linear",
+      "cubic"
+    ],
+    "tolerances_ms": [
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "denominator": "All supplied ECG annotations with complete signal support across every shift/interpolator; no acceptance-based exclusion. Rejection counts as no returned consistent pair, not proven physiological error.",
+    "primary": "Quality ratio 3, shift +1 ms, tangent landmark, report all tolerances; no tuning on new recordings.",
+    "review_seed": 20261207,
+    "review_per_stratum": 4,
+    "review_strata": [
+      "accepted",
+      "rejected"
+    ],
+    "review_state": "Unlabelled; human reviewer required before accuracy claims.",
+    "input_sha256": {
+      "csv/s1_sit.csv": "25601a60611e01fe138a88829b202c95f047764f5ee232b4d3457df460133391",
+      "csv/s1_walk.csv": "5e882b0d8c8ee3b7e039795ba1505f131f11e554cb5cff34a69633edc734d449",
+      "csv/s2_sit.csv": "5f1acd4eb4dcdc48f9e74b2e5b43bf194ed666810caefb707cad903472ee7b24",
+      "csv/s3_sit.csv": "3efb49adbd3966af60183739f9c1bcfc4e41052849d4f78439da44b2c47885b3",
+      "s1_sit.hea": "8f4570b9f58c43d9f0bf1dac3eba71d91acd0d85c6bff33067b7db897ae7209f",
+      "s1_walk.hea": "5fa417918b7dfb2ac44e546a43007f8e45a23b11cbe1af0aecd49ead6304a20c",
+      "s2_sit.hea": "ab456050f9374a1670d2f0ec3fa436e2087deabdd9cd1ccc1078900771c9f7db",
+      "s3_sit.hea": "d7e7b14d0e4d35613c1f199c89b2127de4768176b942373ea7165ec1ba3b97f0"
+    },
+    "detector_sha256_utf8_lf": "75992d00e9d9333a1c941b1d96dbfd091faa60a788e360d06da7e6a62eab98fc"
+  },
+  "protocol_sha256": "d6672f72b2b6bfe8e6db5c12870dfdedfd1682099c6cb56dbb11e79795e8f149",
+  "python": "3.12.7",
+  "numpy": "1.26.4",
+  "source": "https://physionet.org/content/pulse-transit-time-ppg/1.1.0/",
+  "license": "ODbL 1.0",
+  "pairs_sha256": "ca4c3fefa32524f114c567da06888886c1f0b1e1969259ff48aac9dfe753a957",
+  "pair_rows": 178440,
+  "records": 4,
+  "conditions": 120,
+  "code_sha256": {
+    "experiments/coverage_study.py": "cb85e3d407cbb9644bf65a25ed750118f5a8a87735ee8f319c7fa79c76976520",
+    "experiments/pulse_landmarks.py": "637980c999e810ce236711082d3144ef109835d629947e6b86a1ca30e6c8b013",
+    "experiments/interpolation_cohort.py": "2ad22eed6589187224398d72ecebe0d412ada9fdac39b1a97f257c35a73ebf40",
+    "experiments/dataset_audit.py": "209b36f592674816c873b3776f2d49aaad04bd401b1281aa4ae50d447a5695ac"
+  }
+}

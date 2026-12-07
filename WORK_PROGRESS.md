@@ -174,3 +174,15 @@ changes, and commit it with the work it describes.
 - Saved baseline candidates, an audit, the 989-beat comparison cohort, metrics and review figures.
 - Reproduced both new assignments' numerical outputs exactly on a second run.
 - Passed 73 local tests, including five new protocol/provenance checks.
+
+## 2026-12-07 - Assignment 13: Measure coverage and prepare independent review
+
+**Contributor:** Bhargav Gandhi, with Codex-assisted implementation and analysis.
+
+### Work completed
+
+- Reproduced and fixed CSV audit bugs involving duplicate headers and extra cells.
+- Evaluated 120 predeclared conditions across four checksum-verified recordings, retaining rejection counts in the denominator.
+- Saved coverage metrics, audits, source provenance and figures; reproduced numerical outputs exactly.
+- Prepared 22 blinded review cases and an annotation importer; human reviews remain pending.
+- Passed 86 local tests, including 13 new parser, metric and review checks.
