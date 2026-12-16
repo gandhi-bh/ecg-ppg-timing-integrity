@@ -6,7 +6,7 @@ Research on correcting ECG-PPG timing errors while preserving physiological timi
 
 - **Research vertical:** Sensing & Perception
 - **Contributor:** Bhargav Gandhi
-- **Status:** Assignments 01-13 completed: synthetic timing experiments, public-recording audits, exploratory pulse landmarks, controlled timing-error studies, a frozen-settings check on a second recording, and a four-record study that counts rejected beats. Clinical accuracy and recovery of unknown real clock errors have not been established.
+- **Status:** Assignments 01-14 completed: synthetic timing experiments, public-recording audits, exploratory pulse landmarks, controlled timing-error studies, a frozen-settings check on a second recording, and a four-record study that counts rejected beats. Clinical accuracy and recovery of unknown real clock errors have not been established.
 
 ## The idea in simple language
 
@@ -206,6 +206,11 @@ annotated beats, including failures to return a pair, across 120 conditions.
 Run `python -m experiments.blinded_review` to prepare the review packet.
 Independent human annotations are still pending; no landmark accuracy is claimed.
 See the [methods, results, bug fix and reviewer instructions](docs/research/assignment-13-coverage-and-review.md).
+
+## Assignment 14: Clock correction after redetecting pulses
+
+[Two-page progress report](docs/research/assignment-14/Bhargav-Gandhi-Research-Progress.pdf)
+and [replay methods and evidence](docs/research/assignment-14-replay.md).
 
 ## Working process
 
