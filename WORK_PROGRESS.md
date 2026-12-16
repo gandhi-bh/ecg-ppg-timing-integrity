@@ -186,3 +186,12 @@ changes, and commit it with the work it describes.
 - Saved coverage metrics, audits, source provenance and figures; reproduced numerical outputs exactly.
 - Prepared 22 blinded review cases and an annotation importer; human reviews remain pending.
 - Passed 86 local tests, including 13 new parser, metric and review checks.
+
+## 2026-12-15 - Assignment 14: Test correction after waveform drift
+
+**Contributor:** Bhargav Gandhi, with Codex-assisted implementation and analysis.
+
+- Applied positive, negative and zero drift to copies of four recordings and redetected pulses.
+- Compared three correction strategies with unchanged timing and an exact-shift control.
+- Verified identical repeat outputs and passed 90 local tests.
+- Prepared a two-page progress report with findings, exclusions and next steps.
