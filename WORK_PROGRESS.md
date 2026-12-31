@@ -195,3 +195,10 @@ changes, and commit it with the work it describes.
 - Compared three correction strategies with unchanged timing and an exact-shift control.
 - Verified identical repeat outputs and passed 90 local tests.
 - Prepared a two-page progress report with findings, exclusions and next steps.
+
+## 2026-12-31 - Assignment 15 - Faulty clock checks
+
+**Contributor:** Bhargav Gandhi, with Codex-assisted implementation and analysis.
+
+- Compared four timing strategies under noisy and faulty references across three drift profiles.
+- Recorded results and locked the next six recordings before analysis. Passed 94 local tests.

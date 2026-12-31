@@ -1,0 +1,55 @@
+{
+  "inputs": {
+    "csv/s1_sit.csv": "25601a60611e01fe138a88829b202c95f047764f5ee232b4d3457df460133391",
+    "csv/s1_walk.csv": "5e882b0d8c8ee3b7e039795ba1505f131f11e554cb5cff34a69633edc734d449",
+    "csv/s2_sit.csv": "5f1acd4eb4dcdc48f9e74b2e5b43bf194ed666810caefb707cad903472ee7b24",
+    "csv/s3_sit.csv": "3efb49adbd3966af60183739f9c1bcfc4e41052849d4f78439da44b2c47885b3",
+    "s1_sit.hea": "8f4570b9f58c43d9f0bf1dac3eba71d91acd0d85c6bff33067b7db897ae7209f",
+    "s1_walk.hea": "5fa417918b7dfb2ac44e546a43007f8e45a23b11cbe1af0aecd49ead6304a20c",
+    "s2_sit.hea": "ab456050f9374a1670d2f0ec3fa436e2087deabdd9cd1ccc1078900771c9f7db",
+    "s3_sit.hea": "d7e7b14d0e4d35613c1f199c89b2127de4768176b942373ea7165ec1ba3b97f0"
+  },
+  "seeds": [
+    800,
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807,
+    808,
+    809,
+    810,
+    811,
+    812,
+    813,
+    814,
+    815,
+    816,
+    817,
+    818,
+    819
+  ],
+  "records": [
+    "s1_sit",
+    "s2_sit",
+    "s3_sit",
+    "s1_walk"
+  ],
+  "noise_sd_ms": 5,
+  "spacing_s": 60,
+  "numpy": "1.26.4",
+  "source_sha256": "7ca6db085b2c05c097939a0cfef0195185b98e7b5f463dbbf9fe704c9c9a8f21",
+  "profiles": [
+    "none",
+    "linear",
+    "curve"
+  ],
+  "fault_ms": [
+    0,
+    50
+  ],
+  "source": "https://doi.org/10.13026/jpan-6n92",
+  "license": "ODbL 1.0"
+}
