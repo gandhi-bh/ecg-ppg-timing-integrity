@@ -202,3 +202,10 @@ changes, and commit it with the work it describes.
 
 - Compared four timing strategies under noisy and faulty references across three drift profiles.
 - Recorded results and locked the next six recordings before analysis. Passed 94 local tests.
+
+## 2026-12-31 - Assignment 16 - Testing the frozen method on three new subjects
+
+**Contributor:** Bhargav Gandhi, with Codex-assisted implementation and analysis.
+
+- Evaluated the locked correction study on six sitting and walking records from three additional subjects.
+- Saved paired comparisons, coverage, controls and waveform audits. Passed 97 local tests.
