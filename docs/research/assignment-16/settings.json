@@ -1,0 +1,61 @@
+{
+  "inputs": {
+    "csv/s4_sit.csv": "ffef575c1d3a882f3e6b6277674cecfefcdf627107fea06704640aee707f9d39",
+    "csv/s4_walk.csv": "d72a386b8f5bae17c79dd8c0a18c9165d4badad44581a67f25104043fec1923d",
+    "csv/s5_sit.csv": "e2c8912f562bc90fe313b674e7efbcd1e4812fd60b932bc4353d379eb629d68c",
+    "csv/s5_walk.csv": "a7e09981f11715c13b4d9488ca6e52dcc73a798ac222d5c071a94038a6f4397c",
+    "csv/s6_sit.csv": "5d8c859aa7b2bbf1b702f1f5be9276613ac94b6fb8472d67cf1f3b1946314a61",
+    "csv/s6_walk.csv": "7aabaafb0d10aa8fcfcacec7e3f45c42ebd8a9fa270f2b2c2eb587b0e4d5a98d",
+    "s4_sit.hea": "79c930abb81d50410d5cc5afe72a148971fb0329d64f55303398c476ed58c189",
+    "s4_walk.hea": "99824df5a3c5e06fc860f4893f8336d6582dfa630b75112f5b9a6469e4bd780f",
+    "s5_sit.hea": "6a9a0097cd3480adec2abd3a77f2a4710179ae0b9f8076089907b1979eaa4659",
+    "s5_walk.hea": "487429a21f60273aaa1ed8f2b1336250f1ea301899d723ccf86a44ed6435ff4f",
+    "s6_sit.hea": "d2f9c4e26d589e6040e8091c75689f306c6e9f7c08889fc86a32cd03c2dab4bc",
+    "s6_walk.hea": "167e2027c0c808ac9d51a296e5434a421b6fa65d1c04ffe6f475fbad50fc3295"
+  },
+  "seeds": [
+    800,
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807,
+    808,
+    809,
+    810,
+    811,
+    812,
+    813,
+    814,
+    815,
+    816,
+    817,
+    818,
+    819
+  ],
+  "records": [
+    "s4_sit",
+    "s5_sit",
+    "s6_sit",
+    "s4_walk",
+    "s5_walk",
+    "s6_walk"
+  ],
+  "noise_sd_ms": 5,
+  "spacing_s": 60,
+  "numpy": "1.26.4",
+  "source_sha256": "7ca6db085b2c05c097939a0cfef0195185b98e7b5f463dbbf9fe704c9c9a8f21",
+  "profiles": [
+    "none",
+    "linear",
+    "curve"
+  ],
+  "fault_ms": [
+    0,
+    50
+  ],
+  "source": "https://doi.org/10.13026/jpan-6n92",
+  "license": "ODbL 1.0"
+}

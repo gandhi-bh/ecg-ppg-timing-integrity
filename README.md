@@ -6,7 +6,7 @@ Research on correcting ECG-PPG timing errors while preserving physiological timi
 
 - **Research vertical:** Sensing & Perception
 - **Contributor:** Bhargav Gandhi
-- **Status:** Assignments 01-15 completed: synthetic timing experiments, public-recording audits, exploratory pulse landmarks, controlled timing-error studies, a frozen-settings check on a second recording, and a four-record study that counts rejected beats. Clinical accuracy and recovery of unknown real clock errors have not been established.
+- **Status:** Assignments 01-16 cover ten public recordings from six participants, including controlled clock faults. Independent pulse review remains pending.
 
 ## The idea in simple language
 
@@ -215,6 +215,10 @@ and [replay methods and evidence](docs/research/assignment-14-replay.md).
 ## Assignment 15 - Faulty clock checks
 
 [Methods, results and reproduction instructions](docs/research/assignment-15.md)
+
+## Assignment 16 - Testing the frozen method on three new subjects
+
+[Methods, results and reproduction instructions](docs/research/assignment-16.md)
 
 ## Working process
 
